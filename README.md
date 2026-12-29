@@ -1,4 +1,8 @@
 # BriefReady
+## Live Demo
+
+[Visit BriefReady](https://brief-ready-omega-one.vercel.app/)
+
 
 A project request reviewer for freelancers and small teams. Paste one English message, check the quoted evidence and copy a working brief, deliverables list or prioritised questions.
 
